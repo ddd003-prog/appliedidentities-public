@@ -28,11 +28,9 @@
   <meta name="twitter:image" content="https://appliedidentities.com/estate-share-card.png">
 
   
-  
   <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree.woff2" crossorigin>
   
-  <link rel="stylesheet" href="/css/estate.b001ee5d01355af2e90423dffc30cdb4242f0615ea59385c4a48da1846845957.css" integrity="sha256-sAHuXQE1WvLpBCPf/DDNtCQvBhXqWThcSkjaGEaEWVc=">
-  
+  <link rel="stylesheet" href="/css/estate.afdf12b6b824f203d719fa9455be50288ebe5062bb126b6260524786233f5b3a.css" integrity="sha256-r98Strgk8gPXGfqUVb5QKI6&#43;UGK7EmtiYFJHhiM/Wzo=">
 
   
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -52,14 +50,12 @@
   <script defer src="https://analytics.appliedidentities.com/script.js" data-website-id="c9af12f9-17bd-4ec6-b651-20f79714dd1f"></script>
 </head>
 <body>
-  
   <header class="estate-header"><div class="bar">
   <a class="estate-mark" href="/">Applied Identities</a>
   <nav class="estate-nav" aria-label="Estate">
-    <a href="/consulting/">Consulting</a>
     <a href="/governance/">Governance</a>
-    <a href="/commerce/">Commerce</a>
     <a href="/embodied/">Embodied</a>
+    <a href="/consulting/">Consulting</a>
     <a class="btn btn-primary" href="/contact/">Talk to us</a>
   </nav>
 </div></header>
@@ -109,10 +105,10 @@
 <p>An agent drifts from its intended behavior gradually, across weeks of production operation, and nobody detects the drift because no system is measuring behavior against specification. The agent is performing well by every operational metric. Its outputs pass quality checks. Its compliance documentation is current. And it is slowly acting outside the boundaries its deployers intended, because nobody wrote a formal specification for those boundaries, and no system is watching for deviation.</p>
 <p>A regulator or insurer asks for evidence of agent governance, and the organization produces policy documents, risk registers, and evaluation scores. None of these constitute evidence that the agent&rsquo;s actual behavior matches its intended behavior over time. The organization has documentation of governance intent. It does not have evidence of governance in operation. The gap between those two things is precisely the gap that regulatory enforcement, beginning with the EU AI Act&rsquo;s August 2026 deadline for high-risk systems, will expose.</p>
 <h2 id="the-shape-of-what-fills-it">The shape of what fills it</h2>
-<p>Every enterprise deploying agents at scale is building what amounts to a blended workforce, whether it intended to or not. Humans and agents share decision authority, hand tasks to each other, and operate in overlapping domains. Both are participants in organizational workflows — not tools and users but co-workers operating under the same organizational values. This is the recognition at the heart of <a href="/insights/janus-brands/">Janus Brands</a>: in the economy that is forming, both humans and agents are first-class participants in every commercial and operational interaction, and the organizations that treat agents as participants rather than tools will govern them accordingly. The moment both are participants, the organization&rsquo;s values, boundaries, and operating standards must be legible to both.</p>
+<p>Every enterprise deploying agents at scale is building what amounts to a blended workforce, whether it intended to or not. Humans and agents share decision authority, hand tasks to each other, and operate in overlapping domains. Both are participants in organizational workflows — not tools and users but co-workers operating under the same organizational values. This is the recognition at the heart of Janus Brands: in the economy that is forming, both humans and agents are first-class participants in every commercial and operational interaction, and the organizations that treat agents as participants rather than tools will govern them accordingly. The moment both are participants, the organization&rsquo;s values, boundaries, and operating standards must be legible to both.</p>
 <p>That recognition reshapes what governance infrastructure must provide.</p>
-<p><strong>Specification.</strong> If both humans and agents are operating against organizational values, those values must be compiled into formal, versioned, independently inspectable artifacts. Not system prompts. Not configuration files. Governance documents that can be audited, compared across versions, and verified by someone with no access to the agent&rsquo;s runtime. In <a href="/insights/compiled-corporation/">The Compiled Corporation</a>, I described how the agentic workforce transition requires organizations to translate their operational identity from tacit knowledge into explicit specification — to compile the way they work, decide, and create value into formal structures that both humans and agents can operate against. The compilation is bidirectional. The agent needs a specification it can execute against. The human working alongside that agent needs a specification they can supervise against. Same source values, two compiled outputs. Without the formal specification, there is nothing to govern against.</p>
-<p><strong>Continuous measurement.</strong> Specification without measurement is declaration. The governance layer must evaluate whether agents are behaving in accordance with what they were specified to hold, and it must do so continuously, because drift is continuous. A quarterly audit finds what went wrong three months ago. Continuous measurement finds what is going wrong now. In <a href="/insights/decision-surfaces/">Decision Surfaces</a>, I described the boundary architecture between human judgment and agent execution — the interfaces where humans delegate decisions to agents, where agents escalate decisions back, where both participate in shared workflows. Those boundaries are only maintainable if a measurement system is watching whether agents are operating within them, in real time, across every deployment context.</p>
+<p><strong>Specification.</strong> If both humans and agents are operating against organizational values, those values must be compiled into formal, versioned, independently inspectable artifacts. Not system prompts. Not configuration files. Governance documents that can be audited, compared across versions, and verified by someone with no access to the agent&rsquo;s runtime. In The Compiled Corporation, I described how the agentic workforce transition requires organizations to translate their operational identity from tacit knowledge into explicit specification — to compile the way they work, decide, and create value into formal structures that both humans and agents can operate against. The compilation is bidirectional. The agent needs a specification it can execute against. The human working alongside that agent needs a specification they can supervise against. Same source values, two compiled outputs. Without the formal specification, there is nothing to govern against.</p>
+<p><strong>Continuous measurement.</strong> Specification without measurement is declaration. The governance layer must evaluate whether agents are behaving in accordance with what they were specified to hold, and it must do so continuously, because drift is continuous. A quarterly audit finds what went wrong three months ago. Continuous measurement finds what is going wrong now. In Decision Surfaces, I described the boundary architecture between human judgment and agent execution — the interfaces where humans delegate decisions to agents, where agents escalate decisions back, where both participate in shared workflows. Those boundaries are only maintainable if a measurement system is watching whether agents are operating within them, in real time, across every deployment context.</p>
 <p><strong>Independent verification.</strong> The chain from specification through measurement to behavioral record must be inspectable by someone outside the organization. A regulator. An insurer. A customer&rsquo;s procurement team. If accountability depends on trusting the organization&rsquo;s own reporting, the chain collapses into self-attestation. The infrastructure must make the chain independently verifiable without requiring access to proprietary systems or raw operational data.</p>
 <p><strong>Governed evolution.</strong> Agents mature. Their capabilities expand. The boundaries of appropriate behavior shift as trust develops and organizational needs change. The specification must evolve through a documented, auditable lifecycle, not through ad hoc prompt changes that no one tracks. And because both classes of participant are evolving, the human-side specifications must evolve in concert with the agent-side specifications. The governance lifecycle is not a single thread. It is the coordinated evolution of both sides of every workflow boundary.</p>
 <p>These four capabilities are not idiosyncratic requirements. They are what three independent regulatory frameworks have converged on from different starting points. The EU AI Act requires documentation of high-risk AI systems that includes behavioral specifications, risk management, and ongoing monitoring. The NIST AI RMF structures governance around four functions — govern, map, measure, and manage — that map to specification and continuous measurement. In February 2026, NIST launched a dedicated initiative to develop standards specifically for autonomous AI agents. ISO/IEC 42001 requires an AI management system with documented policies, risk assessment, and performance evaluation.</p>
@@ -136,44 +132,30 @@
     <p>Independent behavioral governance for AI agents.</p>
   </div>
   <div class="footer-cols">
+    <div><h4>Governance</h4><ul>
+      <li><a href="/governance/">How it works</a></li>
+      <li><a href="/governance/#verity">Meet a governed agent</a></li>
+    </ul></div>
+    <div><h4>Embodied</h4><ul>
+      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
+    </ul></div>
     <div><h4>Consulting</h4><ul>
       <li><a href="/consulting/">Where are you right now?</a></li>
       <li><a href="/consulting/#engagements">The engagements</a></li>
       <li><a href="/consulting/#pilot">The pilot</a></li>
-    </ul></div>
-    <div><h4>Governance</h4><ul>
-      <li><a href="/governance/">How the layer works</a></li>
-      <li><a href="https://basescan.org/token/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432">Agent registry</a></li>
-      <li><a href="/verify/">Verify a record</a></li>
-    </ul></div>
-    <div><h4>Commerce</h4><ul>
-      <li><a href="/commerce/">An agent that sells, governed</a></li>
-      <li><a href="https://vi.appliedidentities.com/">Governed Commerce, running</a></li>
-      <li><a href="https://vi.appliedidentities.com/ledger/">The Ledger</a></li>
-    </ul></div>
-    <div><h4>Embodied</h4><ul>
-      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
     </ul></div>
     <div><h4>About</h4><ul>
       <li><a href="/about/">The company</a></li>
       <li><a href="/insights/">Insights</a></li>
       <li><a href="/contact/">Contact</a></li>
     </ul></div>
-    <div><h4>3Jane Intelligence</h4><ul>
-      <li><a href="/research/">Research by a governed agent</a></li>
-      <li><a href="https://research.appliedidentities.com/">This week's research</a></li>
-      <li><a href="https://research.appliedidentities.com/morning/latest/">Morning brief</a></li>
-      <li><a href="https://research.appliedidentities.com/receipts/">Receipts</a></li>
-    </ul></div>
   </div>
   <div class="footer-util">
-    <a href="/verify/">Verify</a>
     <a href="https://research.appliedidentities.com/rights.json">Rights</a>
     <span>&copy; 2026 Applied Identities · Atlanta, GA</span>
   </div>
 </div></footer>
 
-  
   
 </body>
 </html>

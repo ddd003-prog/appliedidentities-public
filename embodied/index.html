@@ -28,11 +28,9 @@
   <meta name="twitter:image" content="https://appliedidentities.com/estate-share-card.png">
 
   
-  
   <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree.woff2" crossorigin>
   
-  <link rel="stylesheet" href="/css/estate.b001ee5d01355af2e90423dffc30cdb4242f0615ea59385c4a48da1846845957.css" integrity="sha256-sAHuXQE1WvLpBCPf/DDNtCQvBhXqWThcSkjaGEaEWVc=">
-  
+  <link rel="stylesheet" href="/css/estate.afdf12b6b824f203d719fa9455be50288ebe5062bb126b6260524786233f5b3a.css" integrity="sha256-r98Strgk8gPXGfqUVb5QKI6&#43;UGK7EmtiYFJHhiM/Wzo=">
 
   
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -108,6 +106,7 @@
 .estate-fx .term-body .ok b{color:var(--verified);font-weight:500;}
 .estate-fx .term-body .no{color:var(--text);}
 .estate-fx .term-body .no b{color:var(--orange);font-weight:500;}
+@media (max-width:560px){.estate-fx .term-body div{white-space:normal;padding-left:1.1em;text-indent:-1.1em;}}
 
  
 .estate-fx .reg-status{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin-bottom:16px;
@@ -208,7 +207,7 @@
 .v3 .chain code{font-family:var(--mono);font-size:12px;color:var(--text-3);margin-left:8px;}
 
  
-.v3 .live-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;}
+.v3 .live-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;}
 @media(max-width:820px){.v3 .live-list{grid-template-columns:1fr;}}
 .v3 .live-list a{display:flex;align-items:baseline;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--text);font-size:15px;}
 .v3 .live-list a:hover{border-color:var(--blue);}
@@ -248,14 +247,12 @@
   <script defer src="https://analytics.appliedidentities.com/script.js" data-website-id="c9af12f9-17bd-4ec6-b651-20f79714dd1f"></script>
 </head>
 <body>
-  
   <header class="estate-header"><div class="bar">
   <a class="estate-mark" href="/">Applied Identities</a>
   <nav class="estate-nav" aria-label="Estate">
-    <a href="/consulting/">Consulting</a>
     <a href="/governance/">Governance</a>
-    <a href="/commerce/">Commerce</a>
     <a href="/embodied/" aria-current="true">Embodied</a>
+    <a href="/consulting/">Consulting</a>
     <a class="btn btn-primary" href="/contact/">Talk to us</a>
   </nav>
 </div></header>
@@ -386,44 +383,30 @@
     <p>Independent behavioral governance for AI agents.</p>
   </div>
   <div class="footer-cols">
+    <div><h4>Governance</h4><ul>
+      <li><a href="/governance/">How it works</a></li>
+      <li><a href="/governance/#verity">Meet a governed agent</a></li>
+    </ul></div>
+    <div><h4>Embodied</h4><ul>
+      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
+    </ul></div>
     <div><h4>Consulting</h4><ul>
       <li><a href="/consulting/">Where are you right now?</a></li>
       <li><a href="/consulting/#engagements">The engagements</a></li>
       <li><a href="/consulting/#pilot">The pilot</a></li>
-    </ul></div>
-    <div><h4>Governance</h4><ul>
-      <li><a href="/governance/">How the layer works</a></li>
-      <li><a href="https://basescan.org/token/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432">Agent registry</a></li>
-      <li><a href="/verify/">Verify a record</a></li>
-    </ul></div>
-    <div><h4>Commerce</h4><ul>
-      <li><a href="/commerce/">An agent that sells, governed</a></li>
-      <li><a href="https://vi.appliedidentities.com/">Governed Commerce, running</a></li>
-      <li><a href="https://vi.appliedidentities.com/ledger/">The Ledger</a></li>
-    </ul></div>
-    <div><h4>Embodied</h4><ul>
-      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
     </ul></div>
     <div><h4>About</h4><ul>
       <li><a href="/about/">The company</a></li>
       <li><a href="/insights/">Insights</a></li>
       <li><a href="/contact/">Contact</a></li>
     </ul></div>
-    <div><h4>3Jane Intelligence</h4><ul>
-      <li><a href="/research/">Research by a governed agent</a></li>
-      <li><a href="https://research.appliedidentities.com/">This week's research</a></li>
-      <li><a href="https://research.appliedidentities.com/morning/latest/">Morning brief</a></li>
-      <li><a href="https://research.appliedidentities.com/receipts/">Receipts</a></li>
-    </ul></div>
   </div>
   <div class="footer-util">
-    <a href="/verify/">Verify</a>
     <a href="https://research.appliedidentities.com/rights.json">Rights</a>
     <span>&copy; 2026 Applied Identities · Atlanta, GA</span>
   </div>
 </div></footer>
 
-  
   
 </body>
 </html>

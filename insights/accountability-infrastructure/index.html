@@ -28,11 +28,9 @@
   <meta name="twitter:image" content="https://appliedidentities.com/estate-share-card.png">
 
   
-  
   <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree.woff2" crossorigin>
   
-  <link rel="stylesheet" href="/css/estate.b001ee5d01355af2e90423dffc30cdb4242f0615ea59385c4a48da1846845957.css" integrity="sha256-sAHuXQE1WvLpBCPf/DDNtCQvBhXqWThcSkjaGEaEWVc=">
-  
+  <link rel="stylesheet" href="/css/estate.afdf12b6b824f203d719fa9455be50288ebe5062bb126b6260524786233f5b3a.css" integrity="sha256-r98Strgk8gPXGfqUVb5QKI6&#43;UGK7EmtiYFJHhiM/Wzo=">
 
   
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -52,14 +50,12 @@
   <script defer src="https://analytics.appliedidentities.com/script.js" data-website-id="c9af12f9-17bd-4ec6-b651-20f79714dd1f"></script>
 </head>
 <body>
-  
   <header class="estate-header"><div class="bar">
   <a class="estate-mark" href="/">Applied Identities</a>
   <nav class="estate-nav" aria-label="Estate">
-    <a href="/consulting/">Consulting</a>
     <a href="/governance/">Governance</a>
-    <a href="/commerce/">Commerce</a>
     <a href="/embodied/">Embodied</a>
+    <a href="/consulting/">Consulting</a>
     <a class="btn btn-primary" href="/contact/">Talk to us</a>
   </nav>
 </div></header>
@@ -95,12 +91,12 @@
 <p>The agent&rsquo;s behavioral identity — what it values, how it exercises judgment, where its authority begins and ends — must exist as a formal, versioned, independently inspectable document. Not a system prompt. Not a model card. Not a configuration file buried in a deployment pipeline. A governance artifact that exists independently of the agent&rsquo;s runtime environment.</p>
 <p>This distinction sounds technical. It is organizational. A system prompt is an implementation detail. It lives inside the technical stack, it changes when a developer updates it, and it is invisible to anyone outside the engineering team. A specification is a governance artifact. It can be audited. It can be compared across versions. It can be inspected by a regulator, an insurer, or a customer&rsquo;s procurement team who has no access to the agent&rsquo;s runtime.</p>
 <p>The difference matters because governance that depends on implementation details is governance that only the implementing team can verify. The moment a third party needs to evaluate whether the agent is operating within its intended boundaries, the system prompt is useless. The specification is the artifact that makes external evaluation possible.</p>
-<p>In <a href="/insights/compiled-corporation/">The Compiled Corporation</a>, I described how the agentic workforce transition requires organizations to translate their operational identity into explicit specification — to compile the way they work, decide, and create value into formal structures. What we found, in practice, is that the act of writing the specification is itself transformative. Organizations that sit down to formally specify what an agent is supposed to be, what values it should hold, what decisions it is authorized to make, and where its boundaries are, discover that they have never articulated these things explicitly for the humans doing the same work. The specification forces a clarity that most organizations have been operating without. The agent governance problem turns out to be, in significant part, an organizational identity problem that was invisible before agents required the answers in writing.</p>
+<p>In The Compiled Corporation, I described how the agentic workforce transition requires organizations to translate their operational identity into explicit specification — to compile the way they work, decide, and create value into formal structures. What we found, in practice, is that the act of writing the specification is itself transformative. Organizations that sit down to formally specify what an agent is supposed to be, what values it should hold, what decisions it is authorized to make, and where its boundaries are, discover that they have never articulated these things explicitly for the humans doing the same work. The specification forces a clarity that most organizations have been operating without. The agent governance problem turns out to be, in significant part, an organizational identity problem that was invisible before agents required the answers in writing.</p>
 <h3 id="continuous-behavioral-measurement">Continuous behavioral measurement</h3>
 <p>Specification without measurement is a declaration. It is important. It is not accountability. The second property is the measurement system that evaluates whether the agent is behaving in accordance with its specification, and does so continuously.</p>
 <p>Not output quality. Not error rates. Not latency. Behavioral alignment: is the agent acting in accordance with the values, boundaries, and authority it was specified to hold? This is a different measurement target than what LLMOps or model evaluation provides. Those systems measure whether the agent is performing well. Accountability infrastructure measures whether the agent is performing as specified. An agent can produce excellent outputs while drifting outside its behavioral boundaries. The outputs are good. The behavior is ungoverned. The distinction is invisible to any system that measures only outputs.</p>
 <p>Continuous matters because drift is continuous. An agent that behaves in accordance with its specification on day one and drifts by day ninety has been ungoverned for eighty-nine days by the time a quarterly audit detects the problem. Continuous measurement finds what is going wrong now, not what went wrong last quarter.</p>
-<p>In <a href="/insights/decision-surfaces/">Decision Surfaces</a>, I described the boundary architecture between human judgment and agent execution — the interfaces where humans delegate decisions to agents and where agents escalate decisions back. Those boundaries are where governance becomes observable: the interaction points where behavioral alignment either holds or breaks. Continuous measurement must operate at those boundaries, across every deployment context, because that is where organizational risk concentrates.</p>
+<p>In Decision Surfaces, I described the boundary architecture between human judgment and agent execution — the interfaces where humans delegate decisions to agents and where agents escalate decisions back. Those boundaries are where governance becomes observable: the interaction points where behavioral alignment either holds or breaks. Continuous measurement must operate at those boundaries, across every deployment context, because that is where organizational risk concentrates.</p>
 <p>Every major regulatory framework has converged on this independently. The NIST AI RMF structures governance around a measure-and-manage cycle that assumes ongoing monitoring, not periodic review. The EU AI Act requires ongoing monitoring for high-risk systems. ISO/IEC 42001 requires performance evaluation as part of the management system. Each describes the same requirement: governance is a continuous function, not a periodic event.</p>
 <h3 id="independent-verification">Independent verification</h3>
 <p>The chain from specification through measurement to behavioral record must be inspectable by someone outside the organization. This is the property most consistently missing from the current market and the one that elevates accountability infrastructure from an internal discipline to an infrastructure category.</p>
@@ -116,7 +112,7 @@
 <h2 id="what-this-makes-possible">What this makes possible</h2>
 <p>Compliance and accountability infrastructure are not enemies. Compliance matters. Policy frameworks, risk registers, and audit processes are necessary components of responsible AI deployment. The argument is not that compliance is wrong. It is that compliance alone is incomplete.</p>
 <p>Documentation describes intent. Evidence demonstrates behavior. The enterprise needs both. The market has provided the first. The infrastructure for the second is what is missing.</p>
-<p>The organizations that build accountability infrastructure discover something the market has not yet priced in: it is not just a risk management tool. It is a competitive surface. The enterprise that can demonstrate, independently and continuously, that its agents are behaving in accordance with its stated values is making a trust claim that no competitor relying on compliance documentation alone can match. In <a href="/insights/janus-brands/">Janus Brands</a>, I described the dual-audience economy where both humans and agents are first-class participants in every commercial interaction. In that economy, the ability to verify your agents&rsquo; behavioral alignment is not a compliance checkbox. It is a trust signal that accrues with every interaction, to every audience, human and agent alike.</p>
+<p>The organizations that build accountability infrastructure discover something the market has not yet priced in: it is not just a risk management tool. It is a competitive surface. The enterprise that can demonstrate, independently and continuously, that its agents are behaving in accordance with its stated values is making a trust claim that no competitor relying on compliance documentation alone can match. In Janus Brands, I described the dual-audience economy where both humans and agents are first-class participants in every commercial interaction. In that economy, the ability to verify your agents&rsquo; behavioral alignment is not a compliance checkbox. It is a trust signal that accrues with every interaction, to every audience, human and agent alike.</p>
 <p>The infrastructure is what makes the claim credible. The category is forming around the organizations that recognized the distinction early enough to build for it.</p>
 <hr>
 <p><em>Daniel Davenport is co-founder and Chief Identity Officer of Applied Identities, the governance infrastructure company for the agentic workforce. A business strategist and early-stage technology adopter across four waves — internet, mobile, cloud, AI — he writes about what changes when autonomous agents stop being tools and start being workers, and what enterprises need in place before that transition is safe to make at scale.</em></p>
@@ -131,44 +127,30 @@
     <p>Independent behavioral governance for AI agents.</p>
   </div>
   <div class="footer-cols">
+    <div><h4>Governance</h4><ul>
+      <li><a href="/governance/">How it works</a></li>
+      <li><a href="/governance/#verity">Meet a governed agent</a></li>
+    </ul></div>
+    <div><h4>Embodied</h4><ul>
+      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
+    </ul></div>
     <div><h4>Consulting</h4><ul>
       <li><a href="/consulting/">Where are you right now?</a></li>
       <li><a href="/consulting/#engagements">The engagements</a></li>
       <li><a href="/consulting/#pilot">The pilot</a></li>
-    </ul></div>
-    <div><h4>Governance</h4><ul>
-      <li><a href="/governance/">How the layer works</a></li>
-      <li><a href="https://basescan.org/token/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432">Agent registry</a></li>
-      <li><a href="/verify/">Verify a record</a></li>
-    </ul></div>
-    <div><h4>Commerce</h4><ul>
-      <li><a href="/commerce/">An agent that sells, governed</a></li>
-      <li><a href="https://vi.appliedidentities.com/">Governed Commerce, running</a></li>
-      <li><a href="https://vi.appliedidentities.com/ledger/">The Ledger</a></li>
-    </ul></div>
-    <div><h4>Embodied</h4><ul>
-      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
     </ul></div>
     <div><h4>About</h4><ul>
       <li><a href="/about/">The company</a></li>
       <li><a href="/insights/">Insights</a></li>
       <li><a href="/contact/">Contact</a></li>
     </ul></div>
-    <div><h4>3Jane Intelligence</h4><ul>
-      <li><a href="/research/">Research by a governed agent</a></li>
-      <li><a href="https://research.appliedidentities.com/">This week's research</a></li>
-      <li><a href="https://research.appliedidentities.com/morning/latest/">Morning brief</a></li>
-      <li><a href="https://research.appliedidentities.com/receipts/">Receipts</a></li>
-    </ul></div>
   </div>
   <div class="footer-util">
-    <a href="/verify/">Verify</a>
     <a href="https://research.appliedidentities.com/rights.json">Rights</a>
     <span>&copy; 2026 Applied Identities · Atlanta, GA</span>
   </div>
 </div></footer>
 
-  
   
 </body>
 </html>

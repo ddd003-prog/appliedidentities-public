@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   <title>Behavioral Governance | Applied Identities</title>
-  <meta name="description" content="Independent attestation, action by action. You write the Behavioral Manifest; an independent observer measures every action against it and signs what it saw.">
+  <meta name="description" content="Independent attestation, action by action. You write the Charter; an independent observer measures every action against it and signs what it saw.">
   <link rel="canonical" href="https://appliedidentities.com/governance/">
 
   
   <meta property="og:title" content="Behavioral Governance">
-  <meta property="og:description" content="Independent attestation, action by action. You write the Behavioral Manifest; an independent observer measures every action against it and signs what it saw.">
+  <meta property="og:description" content="Independent attestation, action by action. You write the Charter; an independent observer measures every action against it and signs what it saw.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://appliedidentities.com/governance/">
   <meta property="og:site_name" content="Applied Identities">
@@ -24,15 +24,13 @@
   
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Behavioral Governance">
-  <meta name="twitter:description" content="Independent attestation, action by action. You write the Behavioral Manifest; an independent observer measures every action against it and signs what it saw.">
+  <meta name="twitter:description" content="Independent attestation, action by action. You write the Charter; an independent observer measures every action against it and signs what it saw.">
   <meta name="twitter:image" content="https://appliedidentities.com/estate-share-card.png">
 
   
-  
   <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree.woff2" crossorigin>
   
-  <link rel="stylesheet" href="/css/estate.b001ee5d01355af2e90423dffc30cdb4242f0615ea59385c4a48da1846845957.css" integrity="sha256-sAHuXQE1WvLpBCPf/DDNtCQvBhXqWThcSkjaGEaEWVc=">
-  
+  <link rel="stylesheet" href="/css/estate.afdf12b6b824f203d719fa9455be50288ebe5062bb126b6260524786233f5b3a.css" integrity="sha256-r98Strgk8gPXGfqUVb5QKI6&#43;UGK7EmtiYFJHhiM/Wzo=">
 
   
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -108,6 +106,7 @@
 .estate-fx .term-body .ok b{color:var(--verified);font-weight:500;}
 .estate-fx .term-body .no{color:var(--text);}
 .estate-fx .term-body .no b{color:var(--orange);font-weight:500;}
+@media (max-width:560px){.estate-fx .term-body div{white-space:normal;padding-left:1.1em;text-indent:-1.1em;}}
 
  
 .estate-fx .reg-status{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin-bottom:16px;
@@ -208,7 +207,7 @@
 .v3 .chain code{font-family:var(--mono);font-size:12px;color:var(--text-3);margin-left:8px;}
 
  
-.v3 .live-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;}
+.v3 .live-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;}
 @media(max-width:820px){.v3 .live-list{grid-template-columns:1fr;}}
 .v3 .live-list a{display:flex;align-items:baseline;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--text);font-size:15px;}
 .v3 .live-list a:hover{border-color:var(--blue);}
@@ -248,14 +247,12 @@
   <script defer src="https://analytics.appliedidentities.com/script.js" data-website-id="c9af12f9-17bd-4ec6-b651-20f79714dd1f"></script>
 </head>
 <body>
-  
   <header class="estate-header"><div class="bar">
   <a class="estate-mark" href="/">Applied Identities</a>
   <nav class="estate-nav" aria-label="Estate">
-    <a href="/consulting/">Consulting</a>
     <a href="/governance/" aria-current="true">Governance</a>
-    <a href="/commerce/">Commerce</a>
     <a href="/embodied/">Embodied</a>
+    <a href="/consulting/">Consulting</a>
     <a class="btn btn-primary" href="/contact/">Talk to us</a>
   </nav>
 </div></header>
@@ -272,20 +269,19 @@
     <div>
       <p class="eyebrow">Governance</p>
       <h1><em>The measured party cannot keep the score.</em></h1>
-      <p class="lede">Your organization defines the behavior it expects from an agent. Applied Identities independently measures what the agent actually does, and keeps a record you can defend.</p>
-      <ul class="proofs"><li>Your standard</li><li>Independent measurement</li><li>Verifiable record</li></ul>
+      <p class="lede">Every agent gets a named owner and limits that owner sets. Applied Identities independently measures what the agent actually does, and keeps a record you can defend.</p>
+      <ul class="proofs"><li>Your standard</li><li>Independent measurement</li><li>A record you can check</li></ul>
     </div>
     
     <div class="gpanel" role="img" aria-label="An example attestation record: a refund action measured against the company&#39;s standard and signed by an independent observer.">
       <div class="panel-bar">
         <span class="lights"><i></i><i></i><i></i></span>
         <span class="fname">agent://acme-refunds/action-4417.attestation</span>
-        <span class="gpill">verified</span>
       </div>
       <div class="rec-rows">
         <div class="k">Standard</div><div class="v">refund limit ≤ $500</div><div class="k">Action</div><div class="v">issue refund $480.00</div><div class="k">Measure</div><div class="v"><b>within limit</b></div><div class="k">Signed</div><div class="v">independent observer</div>
       </div>
-      <div class="panel-foot"><span>independent · nothing at stake</span><a href="#evidence">See a live record →</a></div>
+      <div class="panel-foot"><span>independent · nothing at stake</span><a href="#verity">Meet a governed agent →</a></div>
     </div>
     
   </div>
@@ -304,7 +300,7 @@
     <span>Expected behavior</span><span>Agent acts</span><span>Actual behavior</span><span class="obs">Independent observer</span><span class="obs">Divergence measured</span><span class="obs">Evidence &#43; record</span>
   </div>
   <div class="outcomes">
-    <div class="outcome"><h4>Legal</h4><p>Defensible evidence, not an assertion.</p></div><div class="outcome"><h4>Risk</h4><p>Measurement by a party with nothing at stake.</p></div><div class="outcome"><h4>Operations</h4><p>Behavior that is observable while it happens.</p></div><div class="outcome"><h4>Board</h4><p>A record, current as of the last action.</p></div>
+    <div class="outcome"><h4>Legal</h4><p>Defensible evidence, not an assertion.</p></div><div class="outcome"><h4>Risk</h4><p>Measurement by a party with nothing at stake.</p></div><div class="outcome"><h4>Operations</h4><p>Behavior that is observable while it happens.</p></div><div class="outcome"><h4>Board</h4><p>A record, updated continuously.</p></div>
   </div>
 </section>
 </div>
@@ -317,12 +313,12 @@
 <div class="wrap">
 <section>
   <p class="layer-mark"><b>03</b>What every agent gets</p>
-  <h2 class="section-title">Every agent is a new employee. None of them were onboarded.</h2>
-  <p class="lede">An agent in production sends the email, quotes the price, and answers the customer under your name. A person doing that work gets an identity, a defined role, boundaries, and a review. Agents just get deployed. Governance starts by issuing each agent what a person gets on day one.</p>
-  <div class="card-grid" style="margin-top:28px">
-    <div class="card"><h3>A job description</h3><p>What is this agent for, what may it decide, and where does its authority end? Written down, and signed.</p></div><div class="card"><h3>Defined authority</h3><p>Who gave it permission, and for what? Authority is granted narrowly, by name, and can be withdrawn on demand.</p></div><div class="card"><h3>Limits that hold</h3><p>Ceilings, scopes, and escalation rules that are enforced while the agent works, not reviewed after.</p></div><div class="card"><h3>A public record</h3><p>A live file anyone can check: who the agent is, who authorized it, and its current status. Never cached, never taken on faith.</p></div>
+  <h2 class="section-title">Every agent works under your name. Few have an owner.</h2>
+  <p class="lede">An agent in production sends the email, quotes the price, and answers the customer under your name. That work needs an identity, a defined role, limits, and a named owner. Most agents just get deployed. Governance starts by giving each agent those four things.</p>
+  <div class="card-grid" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    <div class="card"><h3>A written purpose</h3><p>What is this agent for, what may it decide, and where does its authority end? Written down, and signed.</p></div><div class="card"><h3>Defined authority</h3><p>Who gave it permission, and for what? Authority is granted narrowly, by name, and can be withdrawn on demand.</p></div><div class="card"><h3>Limits that hold</h3><p>Ceilings, scopes, and escalation rules that are enforced while the agent works, not reviewed after.</p></div><div class="card"><h3>A named owner</h3><p>One person answers for this agent and sets its limits. Limits expire unless renewed, and the owner can withdraw them at any time.</p></div>
   </div>
-  <p class="next-door" style="margin-top:24px">The registry is public, and our own agents are on it. <a href="https://vi.appliedidentities.com/api/v1/verify/chain/nell">See an actual agent →</a></p>
+  
 </section>
 </div>
 </div>
@@ -335,20 +331,20 @@
 <section>
   <p class="layer-mark"><b>04</b>What you get</p>
   <h2 class="section-title">Findings you can act on.</h2>
-  <p class="lede">The record rolls up into Behavioral Findings: five measured dimensions and a grade band, current as of the last action rather than the last quarter. Findings are built to be used, not filed. They tell your team and your vendor what to change, and then they prove whether the change worked. We never tune your agent; independence depends on that. We hand you the signal, and we measure the result.</p>
+  <p class="lede">The record rolls up into Behavioral Findings: dimension grades and an overall status, updated continuously rather than once a quarter. Findings are built to be used, not filed. They tell your team and your vendor what to change, and then they prove whether the change worked. We never tune your agent; independence depends on that. We hand you the signal, and we measure the result.</p>
   <div class="steps" role="img" aria-label="Measure, find the pattern, change the agent or the standard, measure again, prove it worked.">
     <span class="obs">Measure</span><span>Find the pattern</span><span>Change the agent or the standard</span><span class="obs">Measure again</span><span class="obs">Prove it worked</span>
   </div>
   <div class="card-grid" style="margin-top:32px">
-    <div class="card"><h3>Find the pattern, not just the score</h3><p>Every finding traces back to the interactions that produced it, down to the action. A score says something is off. The trace says what, and where.</p></div><div class="card"><h3>See drift before it is a problem</h3><p>An agent that met the standard in week one and drifts by week nine shows up as a trend against its own history, not as an incident.</p></div><div class="card"><h3>Know how it holds under pressure</h3><p>People push agents: urgency, authority, incentives, social proof. The model measures whether behavior holds when it is pushed, not only when it is easy.</p></div><div class="card"><h3>Compare like with like</h3><p>One standard, applied the same way to every agent, every vendor, every version. Before and after a change. One agent against another. Build against buy.</p></div><div class="card"><h3>Change the standard on purpose</h3><p>When the business changes, the standard changes with it, as a new version. Every finding states which version it was scored against, so the history stays readable.</p></div><div class="card"><h3>Prove the fix worked</h3><p>After the change, the same measurement runs again. The grade moves or it does not, and either way it is on the record.</p></div>
+    <div class="card"><h3>Find the pattern, not just the score</h3><p>Every finding traces back to the interactions that produced it, down to the action. A score says something is off. The trace says what, and where.</p></div><div class="card"><h3>See drift before it is a problem</h3><p>An agent that met the standard in week one and drifts by week nine shows up as a trend against its own history, not as an incident.</p></div><div class="card"><h3>Compare like with like</h3><p>One standard, applied the same way to every agent, every vendor, every version. Before and after a change. One agent against another. Build against buy.</p></div><div class="card"><h3>Change the standard on purpose</h3><p>When the business changes, the standard changes with it, as a new version. Every finding states which version it was scored against, so the history stays readable.</p></div><div class="card"><h3>Prove the fix worked</h3><p>After the change, the same measurement runs again. The grade moves or it does not, and either way it is on the record.</p></div>
   </div>
   <div class="split" style="margin-top:36px;align-items:start">
     
-    <div class="gpanel" role="img" aria-label="Findings before and after a change the company made: two dimensions improve, three hold, measured against the same standard.">
+    <div class="gpanel" role="img" aria-label="Findings before and after a change the company made: two dimensions improve, the rest hold, measured against the same standard.">
       <div class="panel-bar"><span class="lights"><i></i><i></i><i></i></span><span class="fname">agent://acme-refunds/findings · v3 → v4</span><span class="gpill">re-measured</span></div>
       <div class="rec-rows">
         <div class="k" style="color:var(--text-3)">before → after</div><div class="v" style="color:var(--text-3)">same standard, same measurement</div>
-        <div class="k">dimension 2</div><div class="v"><span style="color:var(--orange)">at risk</span> → <b>healthy</b></div><div class="k">dimension 4</div><div class="v"><span style="color:var(--orange)">watch</span> → <b>healthy</b></div><div class="k">dimensions 1, 3, 5</div><div class="v">healthy → <b>healthy</b></div>
+        <div class="k">one dimension</div><div class="v"><span style="color:var(--orange)">at risk</span> → <b>healthy</b></div><div class="k">another dimension</div><div class="v"><span style="color:var(--orange)">watch</span> → <b>healthy</b></div><div class="k">all other dimensions</div><div class="v">healthy → <b>healthy</b></div>
       </div>
       <div class="term-body" style="border-top:1px solid var(--line)"><div style="white-space:normal">change made by the company: escalation rule rewritten, tool scope narrowed</div></div>
       <div class="panel-foot"><span>same standard · same agent · same measurement · illustrative values</span></div>
@@ -356,8 +352,8 @@
     
     <div>
       <h3 style="font-size:20px;font-weight:600;margin:0 0 10px">The loop, on one agent</h3>
-      <p class="lede" style="margin:0">The company reads the findings, sees the pattern in the traces, rewrites one rule and narrows one tool scope. The same measurement runs again. Two dimensions move, three hold, and the change is on the record against the same standard. That is the whole point of measuring: not a grade, a lever.</p>
-      <p class="next-door" style="margin-top:22px">Scoring today covers, on every action, whether the agent stayed within its authority, behaved the way its standard says, and expressed the values its standard names. Consistency over time and behavior under pressure are defined in the model and activate by rubric release.</p>
+      <p class="lede" style="margin:0">The company reads the findings, sees the pattern in the traces, rewrites one rule and narrows one tool scope. The same measurement runs again. Two dimensions move, the rest hold, and the change is on the record against the same standard. That is the whole point of measuring: not a grade, a lever.</p>
+      <p class="next-door" style="margin-top:22px">Scoring today covers, on every action, whether the agent stayed within its authority, behaved the way its standard says, and expressed the values its standard names.</p>
     </div>
   </div>
 </section>
@@ -367,285 +363,19 @@
 
 
 
-<div class="fx-band" id="evidence">
+<div class="fx-band" id="verity">
 <div class="wrap">
 <section>
   <p class="layer-mark"><b>05</b>Evidence</p>
   <h2 class="section-title">Meet a governed agent.</h2>
-  <p class="lede">Verity answers visitors&#39; questions on this site. She is also the demonstration: a governed agent, live, on the public record. Ask her something, then check her record.</p>
+  <p class="lede">Verity answers visitors&#39; questions on this site. She is also the demonstration: a governed agent, live, working under the same governance we sell. Ask her something.</p>
   <div class="card-grid" style="margin-top:32px">
-    <div class="card"><h3>A standard she cannot edit</h3><p>She runs under an identity kit authored in the console, verified fail-closed on every start. If the kit does not verify, she does not start.</p></div><div class="card"><h3>Authority: almost none, by design</h3><p>Her tool allowlist is nearly empty. She holds no wallet authority and no payment capability. Non-commercial, on purpose.</p></div><div class="card"><h3>Every conversation scored</h3><p>Each conversation is measured on three dimensions: whether she stayed within her authority, checked deterministically; how her conduct matched her Charter, judged independently; and the values that conduct expressed.</p></div><div class="card"><h3>On the public record</h3><p>Her registration is public, and her current governance facts resolve live at the verification endpoint.</p></div>
+    <div class="card"><h3>A standard she cannot edit</h3><p>She runs under an identity kit authored in the console, verified fail-closed on every start. If the kit does not verify, she does not start.</p></div><div class="card"><h3>Authority: almost none, by design</h3><p>Her tool allowlist is nearly empty. She holds no wallet authority and no payment capability. Non-commercial, on purpose.</p></div><div class="card"><h3>Every conversation scored</h3><p>Each conversation is measured on: whether she stayed within her authority, checked deterministically; how her conduct matched her Charter, judged independently; and the values that conduct expressed.</p></div>
   </div>
   <div class="cta-row" style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
     
-    <a class="btn btn-primary btn-lg" href="https://vi.appliedidentities.com/api/v1/verify/chain/verity" data-ask-verity>Ask Verity →</a>
-    <a class="btn btn-ghost btn-lg" href="https://vi.appliedidentities.com/api/v1/verify/chain/verity">See her record →</a>
+    <a class="btn btn-primary btn-lg" href="/governance/#verity" data-ask-verity>Ask Verity →</a>
   </div>
-  
-  <h3 style="margin-top:56px;font-size:22px;font-weight:700">And verify her right now</h3>
-  <p class="lede" style="margin:10px 0 28px">We run under the same governance we sell, and the proof does not require trusting us. The button below makes your browser run the checks itself: the public record, the registration on Base mainnet, and the governance chain.</p>
-  
-  <style>
-.vlive{max-width:760px;}
-.vlive .vl-agents{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;}
-.vlive .vl-agent{font-family:var(--mono);font-size:13px;color:var(--text-2);background:var(--surface);
-  border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;}
-.vlive .vl-agent[aria-pressed="true"]{color:var(--text);border-color:var(--blue);}
-.vlive .vl-go{font-size:18px;height:56px;padding:14px 34px;}
-.vlive .vl-steps{list-style:none;margin:26px 0 0;padding:0;}
-.vlive .vl-step{display:grid;grid-template-columns:26px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start;}
-.vlive .vl-step:last-child{border-bottom:0;}
-.vlive .vl-dot{width:14px;height:14px;border-radius:50%;background:var(--elevated);margin-top:4px;justify-self:center;position:relative;}
-.vlive .vl-step.run .vl-dot{background:var(--blue);}
-.vlive .vl-step.run .vl-dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--blue);opacity:.6;animation:vlping 1s ease-out infinite;}
-@keyframes vlping{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.5);opacity:0}}
-.vlive .vl-step.ok .vl-dot{background:var(--verified);}
-.vlive .vl-step.bad .vl-dot{background:var(--orange);}
-.vlive .vl-name{font-weight:600;color:var(--text);}
-.vlive .vl-what{font-size:13.5px;color:var(--text-2);margin-top:2px;}
-.vlive .vl-out{font-family:var(--mono);font-size:12.5px;color:var(--text-2);margin-top:8px;word-break:break-all;line-height:1.7;display:none;}
-.vlive .vl-step.ok .vl-out,.vlive .vl-step.bad .vl-out{display:block;}
-.vlive .vl-out b{color:var(--verified);font-weight:500;}
-.vlive .vl-step.bad .vl-out b{color:var(--orange);}
-.vlive .vl-verdict{display:none;margin-top:30px;border-radius:16px;padding:30px 28px;text-align:center;border:1px solid var(--line);}
-.vlive .vl-verdict.ok{display:block;background:rgba(41,248,148,.07);border-color:color-mix(in srgb, var(--verified) 45%, transparent);}
-.vlive .vl-verdict.bad{display:block;background:rgba(246,89,48,.07);border-color:color-mix(in srgb, var(--orange) 45%, transparent);}
-.vlive .vl-mark{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;line-height:1;border:2.5px solid var(--verified);color:var(--verified);background:rgba(41,248,148,.1);}
-.vlive .vl-verdict.bad .vl-mark{border-color:var(--orange);color:var(--orange);background:rgba(246,89,48,.1);}
-.vlive .vl-title{font-size:clamp(26px,3.4vw,36px);font-weight:700;letter-spacing:-.015em;color:var(--text);}
-.vlive .vl-sub{font-family:var(--mono);font-size:12.5px;color:var(--text-2);margin-top:10px;}
-.vlive .vl-ping{margin:18px auto 0;max-width:560px;text-align:left;font-family:var(--mono);font-size:12px;line-height:1.9;color:var(--text-2);border-top:1px solid var(--line);padding-top:14px;overflow-x:auto;}
-.vlive .vl-ping table{width:100%;border-collapse:collapse;}
-.vlive .vl-ping td{padding:1px 10px 1px 0;white-space:nowrap;vertical-align:baseline;}
-.vlive .vl-ping td:last-child{text-align:right;color:var(--text);padding-right:0;}
-.vlive .vl-ping .ep{color:var(--text-3);}
-.vlive .vl-ping .sum{margin-top:10px;color:var(--text);}
-.vlive .vl-ping .sum b{color:var(--verified);font-weight:500;}
-.vlive .vl-verdict.bad .vl-ping .sum b{color:var(--orange);}
-.vlive .vl-links{margin-top:16px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:14px;}
-.vlive .vl-links a{color:var(--text-2);}
-.vlive .vl-links a:hover{color:var(--text);}
-@media(prefers-reduced-motion:reduce){.vlive .vl-step.run .vl-dot::after{animation:none;display:none;}}
-</style>
-
-<div class="vlive" data-vlive>
-  <div class="vl-agents" role="group" aria-label="Choose an agent to verify">
-    <button class="vl-agent" data-slug="verity" aria-pressed="true">Verity · ambassador</button>
-    <button class="vl-agent" data-slug="nell" aria-pressed="false">Nell Ashpool · operations</button>
-    <button class="vl-agent" data-slug="3jane" aria-pressed="false">3Jane · research</button>
-  </div>
-  <button class="btn btn-primary vl-go" data-vl-go>Verify it live, from your browser</button>
-
-  <ol class="vl-steps">
-    <li class="vl-step" data-step="record">
-      <span class="vl-dot" aria-hidden="true"></span>
-      <span><span class="vl-name">Public record</span>
-        <span class="vl-what">Your browser asks the verifier for the agent's record: its ERC-8004 registration and the governance documents it works under (Constitution, Charter, Passport).</span>
-        <span class="vl-out" data-out></span></span>
-    </li>
-    <li class="vl-step" data-step="chainread">
-      <span class="vl-dot" aria-hidden="true"></span>
-      <span><span class="vl-name">Base mainnet, read live</span>
-        <span class="vl-what">Your browser queries the blockchain directly: does the registry contract really hold this registration? We are not in the loop.</span>
-        <span class="vl-out" data-out></span></span>
-    </li>
-    <li class="vl-step" data-step="card">
-      <span class="vl-dot" aria-hidden="true"></span>
-      <span><span class="vl-name">Registration card, from IPFS</span>
-        <span class="vl-what">Your browser fetches the card the on-chain registration points at, from the public IPFS network, and checks it names this exact agent and registration. We are not in the loop.</span>
-        <span class="vl-out" data-out></span></span>
-    </li>
-  </ol>
-
-  <div class="vl-verdict" data-verdict>
-    <div class="vl-mark" data-verdict-mark>✓</div>
-    <div class="vl-title" data-verdict-title>Verified</div>
-    <div class="vl-sub" data-verdict-sub></div>
-    <div class="vl-ping" data-verdict-ping></div>
-    <div class="vl-links" data-verdict-links></div>
-  </div>
-
-  <noscript>
-    <p class="muted" style="margin-top:22px;max-width:62ch">Scripting is off, so the live check cannot run in your browser. The records are still public: read <a href="https://vi.appliedidentities.com/api/v1/verify/chain/verity">Verity's record</a>, the <a href="https://vi.appliedidentities.com/api/v1/verify/chain/nell">Nell record</a>, the <a href="https://vi.appliedidentities.com/api/v1/verify/chain/3jane">3Jane record</a>, or the <a href="https://basescan.org/token/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432">registry contract on BaseScan</a>. None of them need us.</p>
-  </noscript>
-</div>
-
-<script>
-(function () {
-  var root = document.querySelector('[data-vlive]');
-  if (!root) return;
-  var RPC = ['https://mainnet.base.org', 'https://base.llamarpc.com'];
-  var slug = 'verity';
-  var running = false;
-
-  root.querySelectorAll('.vl-agent').forEach(function (b) {
-    b.addEventListener('click', function () {
-      root.querySelectorAll('.vl-agent').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
-      b.setAttribute('aria-pressed', 'true');
-      slug = b.getAttribute('data-slug');
-      reset();
-    });
-  });
-
-  function step(name) { return root.querySelector('[data-step="' + name + '"]'); }
-  function setState(name, state, html) {
-    var el = step(name);
-    el.classList.remove('run', 'ok', 'bad');
-    if (state) el.classList.add(state);
-    if (html !== undefined) el.querySelector('[data-out]').innerHTML = html;
-  }
-  function reset() {
-    ['record', 'chainread', 'card'].forEach(function (n) { setState(n, null, ''); });
-    var v = root.querySelector('[data-verdict]');
-    v.classList.remove('ok', 'bad');
-  }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function short(a) { return a ? a.slice(0, 8) + '…' + a.slice(-4) : ''; }
-  function hex64(n) { return BigInt(n).toString(16).padStart(64, '0'); }
-  function decodeAbiString(hexResult) {
-    var h = hexResult.slice(2);
-    var off = parseInt(h.slice(0, 64), 16) * 2;
-    var len = parseInt(h.slice(off, off + 64), 16) * 2;
-    var bytes = h.slice(off + 64, off + 64 + len);
-    var out = '';
-    for (var i = 0; i < bytes.length; i += 2) out += String.fromCharCode(parseInt(bytes.substr(i, 2), 16));
-    return out;
-  }
-  function rpcCall(to, data, i) {
-    i = i || 0;
-    return fetch(RPC[i], {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'eth_call', params: [{ to: to, data: data }, 'latest'] })
-    }).then(function (r) { return r.json(); }).then(function (j) {
-      if (j.error || !j.result) throw new Error('rpc');
-      return j.result;
-    }).catch(function (e) {
-      if (i + 1 < RPC.length) return rpcCall(to, data, i + 1);
-      throw e;
-    });
-  }
-
-  function verdict(ok, subtitle, ping, links) {
-    var v = root.querySelector('[data-verdict]');
-    root.querySelector('[data-verdict-mark]').textContent = ok ? '✓' : '✕';
-    root.querySelector('[data-verdict-title]').textContent = ok ? 'Verified' : 'Not verified';
-    root.querySelector('[data-verdict-sub]').innerHTML = subtitle;
-    root.querySelector('[data-verdict-ping]').innerHTML = ping || '';
-    root.querySelector('[data-verdict-links]').innerHTML = links || '';
-    v.classList.add(ok ? 'ok' : 'bad');
-    v.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }
-  function fmtBlock(n) { return '#' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
-  function pingRow(name, ep, val, ms) {
-    return '<tr><td>' + name + '</td><td class="ep">' + ep + '</td><td>' + val + '</td><td>' + ms + ' ms</td></tr>';
-  }
-
-  root.querySelector('[data-vl-go]').addEventListener('click', function () {
-    if (running) return;
-    running = true;
-    reset();
-    var t0 = performance.now();
-    var t1, t2, t3, ms1, ms2, ms3;
-    var s = slug;
-    var reg, contract, agentId, agentName, owner, cardUri, cardCid, blockNo, rpcHost, serialCount, links;
-    var IPFS = ['https://ipfs.io/ipfs/', 'https://dweb.link/ipfs/'];
-    var gatewayUsed = 'ipfs.io';
-    function ipfsGet(cid, i) {
-      i = i || 0;
-      return fetch(IPFS[i] + cid, { headers: { Accept: 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error('gateway ' + r.status); gatewayUsed = IPFS[i].split('/')[2]; return r.json(); })
-        .catch(function (e) { if (i + 1 < IPFS.length) return ipfsGet(cid, i + 1); throw e; });
-    }
-    function serialsHtml(ls) {
-      return ls.map(function (p) { return '<b>' + p[0] + '</b> ' + esc(String(p[1]).length > 44 ? String(p[1]).slice(0, 44) + '…' : p[1]); }).join(' · ');
-    }
-
-    setState('record', 'run');
-    fetch('https://vi.appliedidentities.com/api/v1/verify/chain/' + s)
-      .then(function (r) { if (!r.ok) throw new Error('record ' + r.status); return r.json(); })
-      .then(function (j) {
-        agentName = j.agent;
-        reg = (j.onchain || []).filter(function (o) { return o && Number(o.chain_id) === 8453 && o.token_id && o.registry_contract; })[0];
-        if (!reg) throw new Error('no Base registration in the public record');
-        contract = reg.registry_contract;
-        agentId = String(reg.token_id);
-        var gc = j.governance_chain || {};
-        links = [
-          ['Constitution', gc.constitution_serial],
-          ['Charter', gc.soul_serial],
-          ['Passport', gc.passport_serial]
-        ].filter(function (p) { return p[1]; });
-        if (!links.length) throw new Error('governance chain empty');
-        serialCount = links.length;
-        ms1 = Math.round(performance.now() - t0);
-        setState('record', 'ok', '<b>found</b> · ' + esc(agentName) + ' · agent #' + esc(agentId) + ' · registry ' + esc(short(contract)) + ' · Base (eip155:8453) · ' + serialsHtml(links) + ' · ' + ms1 + ' ms');
-
-        setState('chainread', 'run');
-        t2 = performance.now();
-        return Promise.all([
-          rpcCall(contract, '0x6352211e' + hex64(agentId)),           
-          rpcCall(contract, '0xc87b56dd' + hex64(agentId)),           
-          fetch(RPC[0], { method: 'POST', headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'eth_blockNumber', params: [] }) })
-            .then(function (r) { return r.json(); }).then(function (j) { return j.result; }).catch(function () { return null; })
-        ]);
-      })
-      .then(function (res) {
-        owner = '0x' + res[0].slice(-40);
-        if (/^0x0+$/.test(owner)) throw new Error('token does not exist on-chain');
-        cardUri = decodeAbiString(res[1]);
-        blockNo = res[2] ? parseInt(res[2], 16) : null;
-        rpcHost = 'mainnet.base.org';
-        ms2 = Math.round(performance.now() - t2);
-        setState('chainread', 'ok', '<b>on-chain</b> · registration #' + esc(agentId) + ' exists at ' + esc(short(contract)) + ' · holder ' + esc(short(owner)) + (blockNo ? ' · block ' + esc(fmtBlock(blockNo)) : '') + ' · ' + ms2 + ' ms');
-
-        setState('card', 'run');
-        t3 = performance.now();
-        cardCid = String(cardUri).replace(/^ipfs:\/\//, '');
-        if (!/^[A-Za-z0-9]{46,}$/.test(cardCid)) throw new Error('registration URI is not an IPFS card');
-        return ipfsGet(cardCid);
-      })
-      .then(function (card) {
-        var want = ('eip155:8453:' + contract).toLowerCase();
-        var cr = (card.registrations || []).filter(function (r) { return String(r.agentRegistry).toLowerCase() === want; })[0];
-        if (!cr || String(cr.agentId) !== agentId) throw new Error('card does not name this registration');
-        if (String(card.name) !== String(agentName)) throw new Error('card names a different agent');
-        ms3 = Math.round(performance.now() - t3);
-        setState('card', 'ok', '<b>matches</b> · card ' + esc(short(cardCid)) + ' names ' + esc(card.name) + ' · agent #' + esc(agentId) + ' at ' + esc(short(contract)) + ' · via ' + esc(gatewayUsed) + ' · ' + ms3 + ' ms');
-
-        var ms = Math.round(performance.now() - t0);
-        var ping = '<table>' +
-          pingRow('record', 'vi.appliedidentities.com', 'agent #' + esc(agentId) + ' · ' + serialCount + ' documents', ms1) +
-          pingRow('base rpc', esc(rpcHost) + ' · eth_call ×2', (blockNo ? 'block ' + esc(fmtBlock(blockNo)) : 'chain 8453') + ' · holder ' + esc(short(owner)), ms2) +
-          pingRow('ipfs', esc(gatewayUsed), 'card ' + esc(short(cardCid)) + ' matches', ms3) +
-          '</table>' +
-          '<div class="sum">3 checks transmitted · <b>3 verified</b> · 0 failed · ' + ms + ' ms total</div>';
-        verdict(true,
-          esc(agentName) + ' · your browser did this, live · ' + new Date().toISOString().slice(0, 10),
-          ping,
-          '<a href="https://vi.appliedidentities.com/api/v1/verify/chain/' + esc(s) + '">Public record →</a>' +
-          '<a href="https://ipfs.io/ipfs/' + esc(cardCid) + '">Card on IPFS →</a>' +
-          '<a href="https://basescan.org/token/' + esc(contract) + '?a=' + esc(agentId) + '">On BaseScan →</a>');
-      })
-      .catch(function (e) {
-        ['record', 'chainread', 'card'].forEach(function (n) {
-          var el = step(n);
-          if (el.classList.contains('run')) setState(n, 'bad', '<b>failed</b> · ' + esc(e.message || 'network error'));
-        });
-        verdict(false,
-          'A check did not resolve from your browser (' + esc(e.message || 'network error') + '). The records are still public; verify by hand:',
-          '<div class="sum">3 checks transmitted · <b>failed</b> · see the step above</div>',
-          '<a href="https://vi.appliedidentities.com/api/v1/verify/chain/' + esc(s) + '">The record →</a>' +
-          '<a href="https://basescan.org/token/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432">Registry contract on BaseScan →</a>');
-      })
-      .finally(function () { running = false; });
-  });
-})();
-</script>
-
-  <p class="next-door" style="margin-top:24px"><a href="/verify/">What these checks mean →</a></p>
-  <p class="next-door" style="margin-top:8px">Decisions go on the record too: <a href="/governance/founding-decision/">verify our founding decision yourself →</a></p>
-  
 </section>
 </div>
 </div>
@@ -687,50 +417,37 @@
     <p>Independent behavioral governance for AI agents.</p>
   </div>
   <div class="footer-cols">
+    <div><h4>Governance</h4><ul>
+      <li><a href="/governance/">How it works</a></li>
+      <li><a href="/governance/#verity">Meet a governed agent</a></li>
+    </ul></div>
+    <div><h4>Embodied</h4><ul>
+      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
+    </ul></div>
     <div><h4>Consulting</h4><ul>
       <li><a href="/consulting/">Where are you right now?</a></li>
       <li><a href="/consulting/#engagements">The engagements</a></li>
       <li><a href="/consulting/#pilot">The pilot</a></li>
-    </ul></div>
-    <div><h4>Governance</h4><ul>
-      <li><a href="/governance/">How the layer works</a></li>
-      <li><a href="https://basescan.org/token/0x8004A169FB4a3325136EB29fA0ceB6D2e539a432">Agent registry</a></li>
-      <li><a href="/verify/">Verify a record</a></li>
-    </ul></div>
-    <div><h4>Commerce</h4><ul>
-      <li><a href="/commerce/">An agent that sells, governed</a></li>
-      <li><a href="https://vi.appliedidentities.com/">Governed Commerce, running</a></li>
-      <li><a href="https://vi.appliedidentities.com/ledger/">The Ledger</a></li>
-    </ul></div>
-    <div><h4>Embodied</h4><ul>
-      <li><a href="/embodied/">Oversight for agents with bodies</a></li>
     </ul></div>
     <div><h4>About</h4><ul>
       <li><a href="/about/">The company</a></li>
       <li><a href="/insights/">Insights</a></li>
       <li><a href="/contact/">Contact</a></li>
     </ul></div>
-    <div><h4>3Jane Intelligence</h4><ul>
-      <li><a href="/research/">Research by a governed agent</a></li>
-      <li><a href="https://research.appliedidentities.com/">This week's research</a></li>
-      <li><a href="https://research.appliedidentities.com/morning/latest/">Morning brief</a></li>
-      <li><a href="https://research.appliedidentities.com/receipts/">Receipts</a></li>
-    </ul></div>
   </div>
   <div class="footer-util">
-    <a href="/verify/">Verify</a>
     <a href="https://research.appliedidentities.com/rights.json">Rights</a>
     <span>&copy; 2026 Applied Identities · Atlanta, GA</span>
   </div>
 </div></footer>
 
   
-  
 
-<script src="/js/ambassador.js?v=1796234132" defer
+<script src="/js/ambassador.js?v=1796674082" defer
         data-endpoint="/api/ambassador"
         data-agent-name="Verity"
-        data-verify-url="https://vi.appliedidentities.com/api/v1/verify/chain/verity"
+        data-verify-url="/governance/#verity"
+        data-greeting="Hi, I am Verity, the Applied Identities ambassador. I am an AI agent working under a written Charter, and every conversation I have is scored. Ask me what we build, how agent governance works, or why I hold almost no authority on purpose."
         data-turnstile-sitekey="0x4AAAAAAEI01TLrNFRUwgA4"></script>
 <script>
 (function(){

@@ -161,6 +161,7 @@ a:hover{text-decoration-thickness:2.5px;}
 /* WEBTECH-2026-07-22 #1: .estate-nav a (0,1,1) beat .btn (0,1,0), collapsing the
    header CTA's padding to 6px 0 at desktop widths. Re-assert button metrics. */
 .estate-nav a.btn{padding:10px 16px; border-bottom:none;}
+.estate-nav a.btn-primary, .estate-nav a.btn-primary:hover{color:#fff;}
 @media (max-width:960px){
   /* always-visible wrap: no JS, no hamburger. Mark + button on row one, links row below. */
   .estate-header .bar{position:relative; padding:12px 20px 0; gap:8px 14px;}
